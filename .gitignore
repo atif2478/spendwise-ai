@@ -1,0 +1,19 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+*.iml
+/build/
+/coverage/
+
+# Secrets: never commit these.
+env.json
+android/key.properties
+*.jks
+*.keystore
+backend_proxy/.dev.vars
+backend_proxy/node_modules/
+backend_proxy/.wrangler/
+
+# Personal copies kept on this computer only.
+/private_local/
