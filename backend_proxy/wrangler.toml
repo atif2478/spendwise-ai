@@ -1,0 +1,12 @@
+name = "spendwise-ai-proxy"
+main = "src/worker.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+ALLOWED_MODELS = "gemini-3.8-flash,gemini-3.5-flash-lite"
+
+# 20 requests a minute for each network address.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 20, period = 60 }
